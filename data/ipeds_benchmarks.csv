@@ -1,0 +1,5 @@
+metric_name,metric_value,source,notes
+national_retention_rate_all,0.775,NCES IPEDS 2023,Full-time fall-to-fall retention across U.S. institutions
+national_6yr_grad_rate_4yr,0.64,NCES 2022,6-year graduation rate for first-time full-time students at 4-year institutions
+texas_6yr_grad_rate_4yr,0.66,THECB 2025,6-year graduation rate at Texas 4-year institutions
+texas_6yr_grad_rate_2yr,0.44,THECB 2025,6-year graduation rate at Texas 2-year institutions
