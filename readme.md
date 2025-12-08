@@ -205,7 +205,6 @@ Dataset note:
 - No identifiable individual information stored or transmitted  
 
 ---
-
 [Internal CSV]        [UCI Raw CSV]        [Benchmarks]
       |                    |                    |
       v                    v                    v
@@ -237,4 +236,3 @@ Dataset note:
                                 v
                      [Advisors / Instructor /
                       Institutional Decision Makers]
-
