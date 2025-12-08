@@ -206,3 +206,35 @@ Dataset note:
 
 ---
 
+[Internal CSV]        [UCI Raw CSV]        [Benchmarks]
+      |                    |                    |
+      v                    v                    v
++-------------------+  +-------------------+  +------------------+
+| Data Cleaning &   |  | Data Cleaning &   |  | Benchmark Prep   |
+| Transformation    |  | Transformation    |  | (simple struct.) |
++-------------------+  +-------------------+  +------------------+
+       |                      |                       |
+       |                      v                       |
+       |         +---------------------------+        |
+       |         | Feature Engineering &     |        |
+       |         | Predictive Modeling (UCI) |        |
+       |         +---------------------------+        |
+       |                      |                       |
+       |                      v                       |
+       |           [UCI_Predictions CSV]              |
+       |                                              |
+       +------------------------+---------------------+
+                                |
+                                v
+                      +----------------------+
+                      |   Tableau Dashboards |
+                      | D1 Internal Risk     |
+                      | D2 UCI Model Results |
+                      | D3 Benchmarks        |
+                      | D4 Socio-Demographics|
+                      +----------------------+
+                                |
+                                v
+                     [Advisors / Instructor /
+                      Institutional Decision Makers]
+
